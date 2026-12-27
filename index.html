@@ -225,7 +225,7 @@ a{color:#2A2A2E;transition:color .2s ease}a:hover{color:#000000}
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  gap:3px;
+  gap:4px;
   padding:3px 10px;
   border-radius:999px;
   background:#FFF3D1;
@@ -673,13 +673,7 @@ body.is-lang-fading .joy-text-swap{
 
 <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #EFE6CF; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
 <a href="https://wa.me/60127298150" style="flex: 1 1 210px; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border-radius: 999px; background: #25D366; color: #0B2E1F; font-weight: 700; font-size: 16px; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 8px; flex: none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span data-i18n="nav.whatsapp">Book on WhatsApp</span></a>
-<!-- START WIP STATUS BADGE (REMOVE THIS BLOCK BEFORE LIVE DEPLOYMENT) -->
-<div data-wip-badge="true" title="Staging preview — will be removed upon live launch" style="display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; background: #0B132B; border: 1px solid rgba(56, 189, 248, 0.38); color: #38BDF8; font-size: 13px; font-weight: 600; letter-spacing: 0.2px; user-select: none">
-<span class="wip-dot" style="width: 8px; height: 8px; border-radius: 50%; background: #00D4FF; box-shadow: 0 0 8px #00D4FF; flex: none"></span>
-<span>WIP · Dev Mode</span>
-<span aria-hidden="true" style="font-size: 14px; line-height: 1">☕</span>
-</div>
-<!-- END WIP STATUS BADGE -->
+
 </div>
 </div>
 </div>
@@ -2027,15 +2021,15 @@ body.is-lang-fading .joy-text-swap{
       }).join("");
     }
 
-    // 2. Treatments Grid ("Everything your family needs" — first card id="bracesCard")
+    // 2. Treatments Grid ("Everything your family needs" — semantic <article> cards with no dead links)
     const treatmentsGrid = document.getElementById("treatmentsGrid");
     if (treatmentsGrid) {
       treatmentsGrid.innerHTML = dict.treatments.items.map((t, idx) => (
-        '<a href="#treatments"' + (idx === 0 ? ' id="bracesCard"' : "") + ' class="joy-treat-card" style="display: flex; flex-direction: column; gap: 6px; padding: 24px; min-height: 120px; border-radius: 22px; color: #2A2A2E; text-decoration: none">' +
-          '<span class="joy-text-swap" data-dyn-treat-name="' + idx + '" style="font-family: \'Bricolage Grotesque\', sans-serif; font-weight: 700; font-size: 21px">' + escapeHtml(t.name) + "</span>" +
-          '<span class="joy-text-swap" data-dyn-treat-line="' + idx + '" style="font-size: 15px; color: #4A4B50">' + escapeHtml(t.line) + "</span>" +
-          '<span class="joy-text-swap" data-dyn-treat-price="' + idx + '" style="margin-top: auto; font-weight: 700; font-size: 15px; color: #1F4FA3">' + escapeHtml(t.price) + " →</span>" +
-        "</a>"
+        '<article' + (idx === 0 ? ' id="bracesCard"' : "") + ' class="joy-treat-card" style="display: flex; flex-direction: column; gap: 6px; padding: 24px; min-height: 120px; border-radius: 22px; color: #2A2A2E">' +
+          '<h3 class="joy-text-swap" data-dyn-treat-name="' + idx + '" style="font-family: \'Bricolage Grotesque\', sans-serif; font-weight: 700; font-size: 21px; margin: 0">' + escapeHtml(t.name) + "</h3>" +
+          '<p class="joy-text-swap" data-dyn-treat-line="' + idx + '" style="font-size: 15px; color: #4A4B50; margin: 0">' + escapeHtml(t.line) + "</p>" +
+          '<span class="joy-text-swap" data-dyn-treat-price="' + idx + '" style="margin-top: auto; font-weight: 700; font-size: 15px; color: #1F4FA3">' + escapeHtml(t.price) + "</span>" +
+        "</article>"
       )).join("");
     }
 
@@ -2134,7 +2128,7 @@ body.is-lang-fading .joy-text-swap{
       const p = document.querySelector('[data-dyn-treat-price="' + idx + '"]');
       if (n) n.textContent = t.name;
       if (l) l.textContent = t.line;
-      if (p) p.textContent = t.price + " →";
+      if (p) p.textContent = t.price;
     });
 
     const faqList = document.getElementById("faqList");
