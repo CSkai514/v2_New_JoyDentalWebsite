@@ -21,6 +21,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="alternate" hreflang="en" href="https://joydental.com.my/">
 <link rel="alternate" hreflang="ms" href="https://joydental.com.my/?lang=bm">
 <link rel="alternate" hreflang="x-default" href="https://joydental.com.my/">
+<link href="assets/icon/favicon-32x32.png" rel="icon">
+<link href="assets/icon/apple-touch-icon.png" rel="apple-touch-icon">
 
 <!-- Open Graph / Social Sharing -->
 <meta property="og:type" content="website">
@@ -856,7 +858,7 @@ body.is-lang-fading .joy-text-swap{
 <div class="joy-reveal" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px">
 <div style="flex: 1.4 1 380px; min-width: 0; min-height: 260px; max-height: 340px; border-radius: 26px; background: #FFF3D1; overflow: hidden">
 <!-- TEMP ROYALTY-FREE UNSPLASH IMAGE (REPLACE WITH CLIENT STERILISATION ROOM PHOTO) -->
-<img id="safetyRoomImg" src="./assets/photos/new_joydental_web_image2.jpg" alt="Sterile dental instruments and clinical equipment at Joy Dental" style="width: 100%; height: 100%; object-fit: cover; object-position: center 22%; display: block">
+<img id="safetyRoomImg" src="./assets/photos/new_joydental_web_image2.jpg" alt="Sterile dental instruments and clinical equipment at Joy Dental" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: center 22%; display: block">
 </div>
 <div style="flex: 1 1 300px; min-width: 0; padding: 32px 28px; border-radius: 26px; background: #2A2A2E; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center; gap: 14px">
 <h3 data-i18n="safety.bannerTitle" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(26px, 3vw, 32px); line-height: 1.1; margin: 0">Go on, ask to see the pouch.</h3>
@@ -1002,7 +1004,7 @@ body.is-lang-fading .joy-text-swap{
 <!-- FOOTER -->
 <footer style="background: #FFFFFF; border-top: 1px solid #EFE6CF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; font-size: 15px; color: #4A4B50">
-<img src="./assets/d8d124d5c34f8e47d549c33dc2e6034d.png" alt="Joy Dental" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%2272%22 viewBox=%220 0 220 72%22%3E%3Crect width=%22220%22 height=%2272%22 rx=%2220%22 fill=%22%23FFC90A%22/%3E%3Ctext x=%22110%22 y=%2244%22 font-family=%22sans-serif%22 font-weight=%22800%22 font-size=%2226%22 fill=%22%232A2A2E%22 text-anchor=%22middle%22%3EJoy Dental%3C/text%3E%3C/svg%3E';" style="height: 96px; width: auto; display: block">
+<img src="./assets/d8d124d5c34f8e47d549c33dc2e6034d.png" alt="Joy Dental" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%2272%22 viewBox=%220 0 220 72%22%3E%3Crect width=%22220%22 height=%2272%22 rx=%2220%22 fill=%22%23FFC90A%22/%3E%3Ctext x=%22110%22 y=%2244%22 font-family=%22sans-serif%22 font-weight=%22800%22 font-size=%2226%22 fill=%22%232A2A2E%22 text-anchor=%22middle%22%3EJoy Dental%3C/text%3E%3C/svg%3E';" style="height: 96px; width: auto; display: block">
 <div data-i18n-html="footer.tagline"><strong style="color: #2A2A2E">Where Healthy Smiles Begin</strong><br>Kedah · Penang · Johor</div>
 <div data-i18n-html="footer.contact">Customer Service: 012-729 8150<br>enquiry@joydental.com.my</div>
 <div data-i18n="footer.copyright">© 2026 Joy Dental Clinic</div>
@@ -2016,7 +2018,7 @@ body.is-lang-fading .joy-text-swap{
         const g = photos[idx];
         return (
           '<figure style="flex: none; position: relative; width: min(80vw, 540px); height: min(54vw, 360px); margin: 0 20px 0 0; border-radius: 32px; overflow: hidden; background: #FFF3D1">' +
-            '<img data-dyn-gallery-img="' + idx + '" src="' + escapeHtml(g.src) + '" alt="' + escapeHtml(g.alt) + '" onerror="this.onerror=null;this.src=\'' + escapeHtml(g.fallback) + '\';" style="width: 100%; height: 100%; object-fit: cover; display: block">' +
+            '<img data-dyn-gallery-img="' + idx + '" src="' + escapeHtml(g.src) + '" alt="' + escapeHtml(g.alt) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + escapeHtml(g.fallback) + '\';" style="width: 100%; height: 100%; object-fit: cover; display: block">' +
             '<figcaption style="position: absolute; left: 16px; bottom: 16px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.92); color: #2A2A2E; font-size: 14px; font-weight: 700">' +
               '<span class="joy-text-swap" data-dyn-gallery-cap="' + idx + '">' + escapeHtml(g.caption) + "</span>" +
             "</figcaption>" +
